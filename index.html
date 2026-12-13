@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil | Dakar Découverte</title>
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="flex min-h-screen flex-col bg-sky-50 text-zinc-800">
+  <header class="bg-carbleu text-white">
+    <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 p-4">
+      <a href="index.html" class="lien font-serif text-2xl font-bold text-sunujaune">Dakar Découverte</a>
+      <div class="flex gap-5 text-sm">
+        <a href="index.html" class="lien">Accueil</a>
+        <a href="lieux.html" class="lien">Les lieux</a>
+        <a href="proposer.html" class="lien">Proposer un lieu</a>
+      </div>
+    </nav>
+    <div class="bande" aria-hidden="true"></div>
+  </header>
+  <main class="mx-auto w-full max-w-6xl flex-1 p-4 py-8">
+    <section class="rounded-t-[3rem] rounded-b-xl border-8 border-carbleu bg-linear-to-b from-sunujaune to-amber-300 px-6 py-12 text-center text-carbleu md:py-20">
+      <h1 class="mx-auto max-w-3xl font-serif text-4xl font-black md:text-6xl">Prochain arrêt : votre coin préféré de Dakar</h1>
+      <p class="mx-auto mt-4 max-w-xl text-lg text-zinc-900">Dakar Découverte aide habitants et visiteurs à trouver des lieux culturels, des loisirs, des sites naturels et de bonnes adresses.</p>
+      <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+        <a href="lieux.html" class="btn">Voir les lieux</a>
+        <a href="proposer.html" class="rounded-full border-2 border-carbleu px-5 py-2 text-sm font-bold hover:bg-carbleu hover:text-white focus:outline-4 focus:outline-white">Proposer un lieu</a>
+      </div>
+    </section>
+    <section class="mt-12">
+      <h2 class="mb-6 font-serif text-3xl font-bold">À découvrir</h2>
+    <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="flex flex-col overflow-hidden rounded-t-[2rem] rounded-b-lg border-4 border-carbleu bg-white transition hover:-translate-y-1 hover:border-sunurouge focus-within:border-sunurouge motion-reduce:transform-none odd:bg-yellow-50">
+        <img src="images/goree.jpg" alt="Île de Gorée" class="h-44 w-full object-cover">
+        <div class="flex flex-1 flex-col items-start gap-2 p-4">
+          <span class="rounded-full px-3 py-1 text-xs font-medium bg-red-100 text-red-800">Culture</span>
+          <h3 class="font-serif text-xl font-bold">Île de Gorée</h3>
+          <p class="text-sm text-zinc-500">Gorée, au large de Dakar</p>
+          <p class="flex-1">Une île classée à l’UNESCO, sans voitures, aux façades colorées.</p>
+          <a href="lieu-goree.html" class="btn" aria-label="Voir la fiche : Île de Gorée">Voir la fiche</a>
+        </div>
+      </article>
+      <article class="flex flex-col overflow-hidden rounded-t-[2rem] rounded-b-lg border-4 border-carbleu bg-white transition hover:-translate-y-1 hover:border-sunurouge focus-within:border-sunurouge motion-reduce:transform-none odd:bg-yellow-50">
+        <img src="images/madeleine.jpg" alt="Îles de la Madeleine" class="h-44 w-full object-cover">
+        <div class="flex flex-1 flex-col items-start gap-2 p-4">
+          <span class="rounded-full px-3 py-1 text-xs font-medium bg-green-100 text-green-800">Nature</span>
+          <h3 class="font-serif text-xl font-bold">Îles de la Madeleine</h3>
+          <p class="text-sm text-zinc-500">Au large de la corniche ouest</p>
+          <p class="flex-1">Un parc national sauvage, refuge d’oiseaux marins.</p>
+          <a href="lieu-madeleine.html" class="btn" aria-label="Voir la fiche : Îles de la Madeleine">Voir la fiche</a>
+        </div>
+      </article>
+      <article class="flex flex-col overflow-hidden rounded-t-[2rem] rounded-b-lg border-4 border-carbleu bg-white transition hover:-translate-y-1 hover:border-sunurouge focus-within:border-sunurouge motion-reduce:transform-none odd:bg-yellow-50">
+        <img src="images/ngor.jpg" alt="Île de Ngor" class="h-44 w-full object-cover">
+        <div class="flex flex-1 flex-col items-start gap-2 p-4">
+          <span class="rounded-full px-3 py-1 text-xs font-medium bg-sky-100 text-sky-800">Loisirs</span>
+          <h3 class="font-serif text-xl font-bold">Île de Ngor</h3>
+          <p class="text-sm text-zinc-500">Ngor</p>
+          <p class="flex-1">Plages, surf et ruelles calmes à quelques minutes en pirogue.</p>
+          <a href="lieu-ngor.html" class="btn" aria-label="Voir la fiche : Île de Ngor">Voir la fiche</a>
+        </div>
+      </article>
+    </div>
+    </section>
+  </main>
+  <footer class="bg-carbleu text-center text-sm text-white"><div class="bande" aria-hidden="true"></div><p class="p-4">Dakar Découverte, bonne route !</p></footer>
+</body>
+</html>
