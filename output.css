@@ -599,14 +599,6 @@
     .sm\:items-end {
       align-items: flex-end;
     }
-    @media (width < 48rem) {
-      .sm\:max-md\:flex-col {
-        flex-direction: column;
-      }
-      .sm\:max-md\:items-stretch {
-        align-items: stretch;
-      }
-    }
   }
   @media (width >= 48rem) {
     .md\:h-full {
