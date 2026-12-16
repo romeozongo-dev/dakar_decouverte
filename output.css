@@ -235,9 +235,6 @@
   .mt-12 {
     margin-top: calc(var(--spacing) * 12);
   }
-  .mr-2 {
-    margin-right: calc(var(--spacing) * 2);
-  }
   .mb-6 {
     margin-bottom: calc(var(--spacing) * 6);
   }
@@ -277,9 +274,6 @@
   }
   .flex-1 {
     flex: 1;
-  }
-  .cursor-pointer {
-    cursor: pointer;
   }
   .grid-cols-1 {
     grid-template-columns: repeat(1, minmax(0, 1fr));
@@ -383,9 +377,6 @@
   }
   .border-sunujaune {
     border-color: var(--color-sunujaune);
-  }
-  .border-sunurouge {
-    border-color: var(--color-sunurouge);
   }
   .border-zinc-200 {
     border-color: var(--color-zinc-200);
@@ -532,9 +523,6 @@
   .text-zinc-900 {
     color: var(--color-zinc-900);
   }
-  .accent-zinc-900 {
-    accent-color: var(--color-zinc-900);
-  }
   .transition {
     transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
@@ -557,9 +545,6 @@
     .hover\:bg-carbleu:hover {
       background-color: var(--color-carbleu);
     }
-    .hover\:bg-red-50:hover {
-      background-color: var(--color-red-50);
-    }
     .hover\:text-white:hover {
       color: var(--color-white);
     }
@@ -570,16 +555,6 @@
   }
   .focus\:outline-white:focus {
     outline-color: var(--color-white);
-  }
-  .has-checked\:bg-sunurouge:has(:checked) {
-    background-color: var(--color-sunurouge);
-  }
-  .has-checked\:text-white:has(:checked) {
-    color: var(--color-white);
-  }
-  .has-focus-visible\:outline-4:has(:focus-visible) {
-    outline-style: var(--tw-outline-style);
-    outline-width: 4px;
   }
   @media (prefers-reduced-motion: reduce) {
     .motion-reduce\:transform-none {
