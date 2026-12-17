@@ -17,7 +17,7 @@ Puis ouvrir `index.html` dans le navigateur.
 3. **Page d’accueil** : en-tête et navigation, présentation de l’application, liens vers la liste et le formulaire, trois lieux mis en avant.
 4. **Liste des lieux** : six cartes avec nom, catégorie, adresse, image, description et lien vers la fiche, dans une grille responsive.
 5. **Fiche détaillée d’un lieu** : nom, catégorie, adresse, image, description complète, horaires et bouton de retour, réalisés en commits successifs. Six fiches au total.
-6. **À venir** : formulaire de proposition d’un lieu.
+6. **Formulaire de proposition d’un lieu** : nom, catégorie, adresse ou zone, description, adresse d’image facultative, horaires et bouton d’envoi, réalisés champ par champ en commits successifs.
 
 ## Page d’accueil
 
@@ -51,17 +51,33 @@ Sur écran large, l’image et le texte sont côte à côte (`md:grid-cols-2`).
 ### Étape 7 : les cinq autres fiches
 ![Étape 7](captures/fiche-7.png)
 
-## Styles Tailwind utilisés
+## Formulaire de proposition d’un lieu
 
-- Typographie : `font-serif`, `text-4xl`, `font-bold`
-- Couleurs et arrière-plans : `bg-carbleu`, `bg-linear-to-b from-sunujaune to-amber-300`
-- Dimensions : `w-full`, `max-w-6xl`, `h-44`, `h-72`
-- Bordures : `border-4`, `border-l-8`, `rounded-t-[2rem]`, `rounded-2xl`
-- Espacements : `p-4`, `mt-8`, `gap-6`, `gap-8`
-- Alignements : `flex`, `justify-between`, `items-center`, `grid`
-- Responsive : `sm:`, `md:`, `lg:`
-- États : `hover:-translate-y-1`, `focus-within:border-sunurouge`
+### Étape 1 : structure et titre
+![Étape 1](captures/formulaire-1.png)
 
-## Crédits des images
+### Étape 2 : champ nom
+![Étape 2](captures/formulaire-2.png)
 
-À compléter : lien, auteur et licence de chaque photo.
+### Étape 3 : champ catégorie
+![Étape 3](captures/formulaire-3.png)
+
+### Étape 4 : champ adresse ou zone
+![Étape 4](captures/formulaire-4.png)
+
+### Étape 5 : champ description
+![Étape 5](captures/formulaire-5b.png)
+
+### Étape 6 : adresse d’image facultative
+![Étape 6](captures/formulaire-6.png)
+
+### Étape 7 : champ horaires
+![Étape 7](captures/formulaire-7.png)
+
+### Étape 8 : bouton d’envoi
+Le bouton et les champs ont des effets au survol (`hover:`) et au focus (`focus:`).
+![Étape 8](captures/formulaire-8.png)
+
+## Flexbox, grille et responsive
+
+- **Flexbox** :
